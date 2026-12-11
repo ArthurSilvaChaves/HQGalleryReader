@@ -1,0 +1,137 @@
+*{
+    margin: 0;
+    color: white;
+}
+
+body{
+    background-color: #0047F7;
+}
+
+.navbar{
+    display: flex;
+}
+
+
+.bola{
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 10px;
+    border-radius: 100%;
+    width: 70px;
+    height: 70px;
+    background-color: #FA4802;
+    transition: 350ms;
+}
+
+.bola:hover{
+    background-color: #fa480293;
+}
+
+.bola:active {
+    background-color: #FA4802;
+}
+
+.painel {
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    margin: 10px;
+    height: 70px;
+    width: 5px;
+    background-color: #FA4802;
+    border-radius: 1cap;
+    transition: 500ms;
+}
+
+.painel.active{
+    width: 90%;
+}
+
+.navlink{
+    padding-right: 50px;
+    padding-left: 50px;
+    position: relative;
+    display: inline-block;
+    text-decoration: none;
+    color: #ffffff;
+    padding-bottom: 4px;
+}
+
+.navlink::after{
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  height: 3px;
+  background-color: #007bff;
+  transform: scaleX(0);           /* começa "escondida" */
+  transform-origin: center;       /* cresce do centro pra fora */
+  transition: transform 350ms ease; 
+}
+
+.navlink:hover::after {
+  transform: scaleX(1);
+}
+
+.navlink:active::after{
+    transform: scaleX(0);
+}
+
+#reader {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+#viewer {
+  max-width: 900px;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 60vh;
+  background: #111;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+#viewer img,
+#viewer canvas {
+  max-width: 100%;
+  max-height: 80vh;
+  object-fit: contain;
+  display: block;
+}
+
+#controls {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  font-family: sans-serif;
+}
+
+#controls button {
+  background: #222;
+  color: #fff;
+  border: none;
+  padding: 8px 16px;
+  font-size: 20px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+
+#controls button:hover:not(:disabled) {
+  background: #444;
+}
+
+#controls button:disabled {
+  opacity: 0.3;
+  cursor: not-allowed;
+}

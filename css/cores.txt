@@ -1,0 +1,3 @@
+principal: branco -> #ffffff
+secundario: azul -> #0047F7
+complemento: laranja -> #FA4802

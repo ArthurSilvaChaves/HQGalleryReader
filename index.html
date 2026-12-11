@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Início</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="bola" id="bolabtn"></div>
+        <div class="painel">
+            <ul type="none" style="display: flex;">
+                <li><a href="" class="navlink">Início</a></li>|
+                <li><a href="" class="navlink">Ver Quadrinhos</a></li>|
+                <li><a href="" class="navlink">Cadastrar Quadrinhos</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <input type="file" accept=".cbz,.pdf" id="fileInput">
+    <br>
+    <div id="reader">
+        <div id="viewer"></div>
+
+        <div id="controls">
+            <button id="prevBtn" aria-label="Página anterior">‹</button>
+            <span id="pageInfo">1 / 1</span>
+        <button id="nextBtn" aria-label="Próxima página">›</button>
+        </div>
+</div>
+</body>
+<script src="js/script.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+</html>
